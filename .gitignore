@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+
+# Cookies and sensitive data
+cookies/
+*.json
+!package.json
+
+# Debug files
+debug_*.png
+
+# Output and logs
+output/
+logs/
+nul
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Following list (contains personal data)
+following_list.txt

@@ -1,0 +1,10 @@
+# AI News Bot Dependencies
+
+# Browser automation
+playwright>=1.40.0
+
+# OpenAI-compatible API client (for DeepSeek)
+openai>=1.0.0
+
+# HTTP requests (for Telegram)
+requests>=2.31.0
